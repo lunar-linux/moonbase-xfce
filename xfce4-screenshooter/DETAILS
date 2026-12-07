@@ -1,11 +1,11 @@
           MODULE=xfce4-screenshooter
-         VERSION=1.11.3
+         VERSION=1.11.4
           SOURCE=$MODULE-$VERSION.tar.xz
       SOURCE_URL=https://archive.xfce.org/src/apps/xfce4-screenshooter/${VERSION%.*}
-      SOURCE_VFY=sha256:1f6a14f7d1b0c440f31e24a8cc4fe2996185357fa786f0c2cdfe564ef673a710
+      SOURCE_VFY=sha256:20ce209a3d50682a9332ea0cbdd0e5fe41e5f4d30d5c0a07902ff7cc1cb7776a
         WEB_SITE=https://docs.xfce.org/apps/xfce4-screenshooter/start
          ENTERED=20061124
-         UPDATED=20260802
+         UPDATED=20261207
            SHORT="An XFCE plugin to take screenshots"
 
 cat << EOF
