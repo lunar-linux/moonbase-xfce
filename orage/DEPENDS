@@ -1,7 +1,6 @@
 depends glib-2
 depends popt
 depends libical
-depends gtk+-3
 depends libxfce4ui
 depends xfce4-dev-tools
 
