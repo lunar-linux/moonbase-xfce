@@ -1,12 +1,12 @@
         MODULE=thunar
-       VERSION=4.20.10
+       VERSION=4.20.11
         SOURCE=$MODULE-$VERSION.tar.bz2
     SOURCE_URL=https://archive.xfce.org/src/xfce/thunar/${VERSION%.*}
-    SOURCE_VFY=sha256:a5a32b51028dc821155e44cdec025fe70398bae193c619ae6ba8b1babf6f49f1
+    SOURCE_VFY=sha256:fcd1f843f2d7eb3b0cd78dbf08fde6ce7f3b637472ed48a091a865e44b799c89
       WEB_SITE=https://docs.xfce.org/xfce/thunar/start
       REPLACES=Thunar
        ENTERED=20060407
-       UPDATED=20260923
+       UPDATED=20261213
          SHORT="File manager for xfce"
 
 cat << EOF
