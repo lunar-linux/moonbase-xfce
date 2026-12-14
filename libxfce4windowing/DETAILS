@@ -1,11 +1,11 @@
           MODULE=libxfce4windowing
-         VERSION=4.20.6
+         VERSION=4.20.7
           SOURCE=$MODULE-$VERSION.tar.bz2
       SOURCE_URL=https://archive.xfce.org/src/xfce/$MODULE/${VERSION%.*}
-      SOURCE_VFY=sha256:2d06b6a567c965afbca1a51419fc728fd83bd0460e30ab62c34564d5e0aac9e3
-        WEB_SITE=https://gitlab.xfce.org/xfce/libxfce4windowing
+      SOURCE_VFY=sha256:01320b279648ab5b13263f8d260bc5958be599e1eaac77c4503598dfcf96c8bb
+        WEB_SITE=https://docs.xfce.org/xfce/libxfce4windowing/start
          ENTERED=20241224
-         UPDATED=20260802
+         UPDATED=20261214
            SHORT="Window abstraction library for Xfce4"
 
 cat << EOF

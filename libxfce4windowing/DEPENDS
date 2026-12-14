@@ -7,22 +7,22 @@ depends xrandr
 depends xfce4-dev-tools
 
 optional_depends libX11 \
-                 "--enable-x11" \
-                 "--disable-x11" \
+                 "-D x11=enabled" \
+                 "-D x11=disabled" \
                  "for running on Xorg-based windowing systems"
 
 optional_depends wayland \
-                 "--enable-wayland" \
-                 "--disable-wayland" \
+                 "-D wayland=enabled" \
+                 "-D wayland=disabled" \
                  "for running on Wayland-based windowing systems"
 
 optional_depends gobject-introspection \
-                 "--enable-introspection=yes" \
-                 "--enable-introspection=no" \
+                 "-D introspection=true" \
+                 "-D introspection=false" \
                  "for object introspection" \
                  "y"
 
 optional_depends gtk-doc \
-                 "--enable-gtk-doc" \
-                 "--enable-gtk-doc=no --enable-gtk-doc-html=no" \
+                 "-D gtk-doc=true" \
+                 "-D gtk-doc=false" \
                  "to generate documentation" "n"
