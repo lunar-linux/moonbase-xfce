@@ -1,11 +1,11 @@
           MODULE=xfce4-session
-         VERSION=4.20.4
+         VERSION=4.20.5
           SOURCE=$MODULE-$VERSION.tar.bz2
       SOURCE_URL=https://archive.xfce.org/src/xfce/$MODULE/${VERSION%.*}
-      SOURCE_VFY=sha256:805c373378d080754d69dd2f20db95cdc066c89a4f024a41435ca0d66571c402
+      SOURCE_VFY=sha256:822164c8619f9fcf23e07f6a0141da5b34b93238cf176bd4c4e35b1eb1ecb119
         WEB_SITE=http://www.xfce.org/projects/xfce4-session
          ENTERED=20030715
-         UPDATED=20260802
+         UPDATED=20261217
            SHORT="Session manager for Xfce4"
 
 cat << EOF
