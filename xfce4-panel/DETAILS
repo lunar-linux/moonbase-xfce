@@ -1,17 +1,16 @@
           MODULE=xfce4-panel
-         VERSION=4.20.8
+         VERSION=4.20.9
           SOURCE=$MODULE-$VERSION.tar.bz2
       SOURCE_URL=https://archive.xfce.org/src/xfce/$MODULE/${VERSION%.*}
-      SOURCE_VFY=sha256:d69cb1f377953aeb1fb9bdbcef12c246bea66586e3f2868f3b758e0e8ce3d3fe
+      SOURCE_VFY=sha256:eb73df143602e8694c40b75bf7161427803d417b15e7503d894b6370c71b0421
         WEB_SITE=http://www.xfce.org/projects/xfce4-panel
             TYPE=meson
          ENTERED=20030715
-         UPDATED=20260731
+         UPDATED=20261217
            SHORT="Xfce4 panel"
 
 cat << EOF
-xfce4-panel -- The panel for the Xfce4 desktop environment. Provides
-program lauchers, menus, and several plugins like a clock, a pager and
-a mail checker. Allows external plugins to be written and installed
-separately.
+xfce4-panel -- The panel for the Xfce4 desktop environment. Provides program
+lauchers, menus, and several plugins like a clock, a pager and a mail checker.
+Allows external plugins to be written and installed separately.
 EOF
